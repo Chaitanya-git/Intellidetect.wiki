@@ -55,3 +55,14 @@ Loading a network is as easy as as clicking "Load network from file" in the "Fil
 
 When a network is trained and saved, the trained parameters are also saved in the network's dedicated directory, where the configuration file resides. The parameters are stored as `parameters.csv` and the training stats are stored as `trainingStats.csv`
 
+## Training statistics
+
+When a network is trained, data on the network's performance during training is aggregated. This data can be viewed as a nice loss vs training iteration graph from the "Training statistics" option in the "Tools" menu.
+
+## Training on individual examples
+
+Intellidetect also allows the user to correct the network manually when it gets an example image loaded into the interface wrong. A single example can be trained on by selecting "Train on current input" from the tools menu. This is generally not advisable on a pretrained network as the single example can significantly affect the performance of the network on other examples.
+
+## More screenshots
+![more ui screenshots of the training statistics and inference process, along with the training logs](https://github.com/Chaitanya-git/Intellidetect/blob/master/images/IntelliDetect2.png)
+
